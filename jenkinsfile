@@ -162,7 +162,7 @@ pipeline {
 
 ---------------------------------------------------------------------------------------------------------
 
-https://devopspilot.com/jenkins/pipelines/
+https://docs.devopspilot.com/jenkins/pipelines/ ---> start here
 
 https://www.jenkins.io/doc/book/pipeline/
 https://www.jenkins.io/doc/book/pipeline/syntax/
